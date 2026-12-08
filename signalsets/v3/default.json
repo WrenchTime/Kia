@@ -34,8 +34,8 @@
   ]},
 { "hdr": "740", "dbg": true, "cmd": {"21": "C0"}, "freq": 5,
   "signals": [
-    {"id": "KIA_RPM_740",             "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383,                        "div": 4,              "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "KIA_VSS_740",             "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                 "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "KIA_RPM_740",             "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383,                        "div": 4,              "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
+    {"id": "KIA_VSS_740",             "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                 "unit": "kilometersPerHour" }, "name": "Vehicle speed",                       "suggestedMetric": "speed"},
     {"id": "KIA_REL_ACCEL_PEDAL_POS", "path": "Movement",     "fmt": {"bix": 56,  "len": 8,  "max": 100,               "mul": 20, "div": 51,             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "KIA_SUP_V",               "path": "Battery",      "fmt": {"bix": 64,  "len": 8,  "max": 25.5,                         "div": 10,             "unit": "volts"             }, "name": "Supply voltage"},
     {"id": "KIA_SYSTEM_V",            "path": "Battery",      "fmt": {"bix": 72,  "len": 8,  "max": 25.5,                         "div": 10,             "unit": "volts"             }, "name": "System voltage"},
@@ -217,14 +217,13 @@
     {"id": "KIA_TP_FL_V2",      "path": "Tires", "fmt": {"bix": 32,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure front left",          "suggestedMetric": "frontLeftTirePressure"},
     {"id": "KIA_TT_FL",         "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front left",       "suggestedMetric": "frontLeftTireTemperature"},
     {"id": "KIA_TPMS_TEMP_FL",  "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Front left tire temperature",       "suggestedMetric": "frontLeftTireTemperature"},
-    {"id": "KIA_TT_FL_PRE21",   "path": "Tires", "fmt": {"bix": 40,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front left"},
     {"id": "KIA_TW_FL",         "path": "Tires", "fmt": {"bix": 56,  "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert front left"},
     {"id": "KIA_FL_INVALID",    "path": "Tires", "fmt": {"bix": 62,  "len": 1, "max": 1,                                                                     "unit": "noyes"   }, "name": "Front left tire reading invalid?"},
     {"id": "KIA_TP_FR",         "path": "Tires", "fmt": {"bix": 64,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure front right",         "suggestedMetric": "frontRightTirePressure"},
     {"id": "KIA_TP_FR_PRE21",   "path": "Tires", "fmt": {"bix": 64,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure front right",         "suggestedMetric": "frontRightTirePressure"},
     {"id": "KIA_TT_FR",         "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
     {"id": "KIA_TP_FR_V2",      "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure front right",         "suggestedMetric": "frontRightTirePressure"},
-    {"id": "KIA_TT_FR_PRE21",   "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right"},
+    {"id": "KIA_TT_FR_PRE21",   "path": "Tires", "fmt": {"bix": 72,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
     {"id": "KIA_TT_FR_V2",      "path": "Tires", "fmt": {"bix": 80,  "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature front right",      "suggestedMetric": "frontRightTireTemperature"},
     {"id": "KIA_TPMS_ALERT_FR", "path": "Tires", "fmt": {"bix": 88,  "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert front right"},
     {"id": "KIA_FR_INVALID",    "path": "Tires", "fmt": {"bix": 94,  "len": 1, "max": 1,                                                                     "unit": "noyes"   }, "name": "Front right tire reading invalid?"},
@@ -234,8 +233,7 @@
     {"id": "KIA_TP_RL_PRE24",   "path": "Tires", "fmt": {"bix": 96,  "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "nullmax": 51,  "unit": "psi"     }, "name": "Tire pressure rear left",           "suggestedMetric": "rearLeftTirePressure"},
     {"id": "KIA_TT_RR",         "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear right",       "suggestedMetric": "rearRightTireTemperature"},
     {"id": "KIA_TT_RR_PRE21",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50,                 "unit": "celsius" }, "name": "Rear right tire temperature",       "suggestedMetric": "rearRightTireTemperature"},
-    {"id": "KIA_TT_RL_PRE21",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left"},
-    {"id": "KIA_TT_RL_PRE24",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
+    {"id": "KIA_TT_RL_PRE21",   "path": "Tires", "fmt": {"bix": 104, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "KIA_TP_RL_V2",      "path": "Tires", "fmt": {"bix": 112, "len": 8, "max": 51,              "div": 5,             "nullmin": 0,                   "unit": "psi"     }, "name": "Tire pressure rear left",           "suggestedMetric": "rearLeftTirePressure"},
     {"id": "KIA_TT_RL_V2",      "path": "Tires", "fmt": {"bix": 120, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "nullmax": 205, "unit": "celsius" }, "name": "Tire temperature rear left",        "suggestedMetric": "rearLeftTireTemperature"},
     {"id": "KIA_TPMS_ALERT_RR", "path": "Tires", "fmt": {"bix": 120, "len": 8, "max": 1,                                                                     "unit": "noyes"   }, "name": "Tire alert rear right"},
@@ -323,7 +321,7 @@
   ]},
 { "hdr": "7B3", "rax": "7BB", "dbg": true, "cmd": {"22": "0102"}, "freq": 1,
   "signals": [
-    {"id": "KIA_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Coolant temperature"},
+    {"id": "KIA_HVAC_COOLANT_T",  "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Coolant temperature",  "suggestedMetric": "engineCoolantTemperature"},
     {"id": "KIA_HVAC_INVERTER_T", "path": "Engine", "fmt": {"bix": 96, "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Inverter temperature"}
   ]},
 { "hdr": "7C6", "rax": "7CE", "fcm1": true, "dbg": true, "cmd": {"22": "B002"}, "freq": 1,
@@ -341,7 +339,7 @@
   ]},
 { "hdr": "7D1", "rax": "7D9", "dbg": true, "cmd": {"21": "01"}, "freq": 0.25,
   "signals": [
-    {"id": "KIA_VSS_AVG",        "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "KIA_VSS_AVG",        "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Vehicle speed",                 "suggestedMetric": "speed"},
     {"id": "KIA_FL_VSS",         "path": "Movement", "fmt": {"bix": 88,  "len": 8,  "max": 127,    "min": -128,                 "sign": true, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "KIA_TIRE_FL_VSS_V1", "path": "Movement", "fmt": {"bix": 88,  "len": 8,  "max": 255,                                               "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "KIA_FR_VSS",         "path": "Movement", "fmt": {"bix": 96,  "len": 8,  "max": 127,    "min": -128,                 "sign": true, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
@@ -465,6 +463,7 @@
     {"id": "KIA_CONTROL_MODULE_VOLTAGE_AFTER_IGNITION_FD", "path": "Battery",  "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                   "unit": "scalar"  },                   "name": "Control module voltage after ignition, raw count"},
     {"id": "KIA_MIS_1",                                    "path": "Engine",   "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #1"},
     {"id": "KIA_ENGINE_RPM",                               "path": "Movement", "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 16383.75,                                   "div": 4,                     "unit": "rpm"        },                                                          "name": "Engine RPM"},
+    {"id": "KIA_ENGINE_RPM_FD",                            "path": "Movement", "fmt": {"bix": 56,  "len": 16, "blsb": true,  "max": 16383.75,                                   "div": 4,                     "unit": "rpm"        },                                                          "name": "Engine RPM",                                "suggestedMetric": "engineSpeed"},
     {"id": "KIA_MIS_2",                                    "path": "Engine",   "fmt": {"bix": 72,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #2"},
     {"id": "KIA_COMMANDED_ENGINE_IDLE_RPM",                "path": "Movement", "fmt": {"bix": 72,  "len": 8,  "max": 2550,                    "mul": 10,                                    "unit": "rpm"     },                   "name": "Commanded engine idle RPM"},
     {"id": "KIA_MIS_3",                                    "path": "Engine",   "fmt": {"bix": 88,  "len": 16, "blsb": true,  "max": 65535,                                                                    "unit": "scalar"     },                                                          "name": "Misfire count #3"},
@@ -475,12 +474,14 @@
     {"id": "KIA_INTAKE_MANIFOLD_ABSOLUTE_PRESSURE_FD",     "path": "Engine",   "fmt": {"bix": 128, "len": 16, "blsb": true,  "max": 255.996,                                    "div": 256,                   "unit": "kilopascal" },                                                          "name": "Intake manifold absolute pressure",         "suggestedMetric": "absoluteBoostPressure"},
     {"id": "KIA_COOLANT_T_SENSOR_VOLTAGE",                 "path": "Battery",  "fmt": {"bix": 184, "len": 16, "blsb": true,  "max": 319,                   "mul": 0.0048828125,                               "unit": "volts"      },                                                          "name": "Coolant temperature sensor voltage"},
     {"id": "KIA_COOLANT_T_SENSOR_VOLTAGE_FD",              "path": "Battery",  "fmt": {"bix": 184, "len": 16, "blsb": true,  "max": 319.9951,              "mul": 0.0048828125,                               "unit": "volts"      },                                                          "name": "Coolant temperature sensor voltage"},
-    {"id": "KIA_ENGINE_COOLANT_T",                         "path": "Engine",   "fmt": {"bix": 200, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine coolant temperature"},
+    {"id": "KIA_ENGINE_COOLANT_T",                         "path": "Engine",   "fmt": {"bix": 200, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine coolant temperature",                       "suggestedMetric": "engineCoolantTemperature"},
+    {"id": "KIA_ENGINE_COOLANT_T_FD",                      "path": "Engine",   "fmt": {"bix": 200, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine coolant temperature"},
     {"id": "KIA_IAT_SENSOR_VOLTAGE",                       "path": "Battery",  "fmt": {"bix": 248, "len": 16, "blsb": true,  "max": 319,                   "mul": 0.0048828125,                               "unit": "volts"      },                                                          "name": "IAT sensor voltage"},
     {"id": "KIA_IAT_SENSOR_VOLTAGE_FD",                    "path": "Battery",  "fmt": {"bix": 248, "len": 16, "blsb": true,  "max": 319.9951,              "mul": 0.0048828125,                               "unit": "volts"      },                                                          "name": "Intake air temperature sensor voltage"},
     {"id": "KIA_INTAKE_AIR_T",                             "path": "Engine",   "fmt": {"bix": 264, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Intake air temperature",                           "suggestedMetric": "intakeAirTemperature"},
     {"id": "KIA_INTAKE_AIR_T_FD",                          "path": "Engine",   "fmt": {"bix": 264, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Intake air temperature"},
-    {"id": "KIA_ENGINE_OIL_T",                             "path": "Engine",   "fmt": {"bix": 272, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine oil temperature"}
+    {"id": "KIA_ENGINE_OIL_T",                             "path": "Engine",   "fmt": {"bix": 272, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine oil temperature",                           "suggestedMetric": "engineOilTemperature"},
+    {"id": "KIA_ENGINE_OIL_T_FD",                          "path": "Engine",   "fmt": {"bix": 272, "len": 8,  "max": 143.25, "min": -48,      "mul": 0.75,                      "add": -48, "unit": "celsius" },                   "name": "Engine oil temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "02"}, "freq": 1,
   "signals": [
@@ -733,7 +734,7 @@
     {"id": "KIA_TURBINE_SPD_7E0", "path": "Movement", "fmt": {"bix": 64,  "len": 16, "max": 16383.75,              "div": 4,              "unit": "rpm"     }, "name": "Turbine speed"},
     {"id": "KIA_OUTPUT_SPD",      "path": "Movement", "fmt": {"bix": 80,  "len": 16, "max": 16383.75,              "div": 4,              "unit": "rpm"     }, "name": "Output speed"},
     {"id": "KIA_TQ_CONV_SLIP",    "path": "Engine",   "fmt": {"bix": 104, "len": 16, "max": 15871.75, "min": -512, "div": 4, "add": -512, "unit": "rpm"     }, "name": "Torque converter slip"},
-    {"id": "KIA_ATF_T_7E0",       "path": "Engine",   "fmt": {"bix": 264, "len": 8,  "max": 215,      "min": -40,            "add": -40,  "unit": "celsius" }, "name": "Transmission fluid temperature"}
+    {"id": "KIA_ATF_T_7E0",       "path": "Engine",   "fmt": {"bix": 264, "len": 8,  "max": 215,      "min": -40,            "add": -40,  "unit": "celsius" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "B3"}, "freq": 30,
   "signals": [
@@ -741,22 +742,21 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "21A0"}, "freq": 10,
   "signals": [
-    {"id": "KIA_ATF_TEMP", "path": "Transmission", "fmt": {"bix": 16, "len": 8, "max": 255, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature"}
+    {"id": "KIA_ATF_TEMP", "path": "Transmission", "fmt": {"bix": 16, "len": 8, "max": 255, "mul": 9, "div": 5, "add": -40, "unit": "fahrenheit" }, "name": "Transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E001"}, "freq": 2,
   "signals": [
     {"id": "KIA_BATTERY_V",                   "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                                              "unit": "volts"   }, "name": "Battery voltage"},
-    {"id": "KIA_BATTERY_V_26",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage"},
+    {"id": "KIA_BATTERY_V_26",                "path": "Battery", "fmt": {"bix": 32,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage",                "suggestedMetric": "starterBatteryVoltage"},
     {"id": "KIA_BATTERY_V_AFTER_IGNITION",    "path": "Battery", "fmt": {"bix": 40,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                                              "unit": "volts"   }, "name": "Battery voltage after ignition"},
     {"id": "KIA_BATTERY_V_AFTER_IGNITION_26", "path": "Battery", "fmt": {"bix": 40,  "len": 8, "max": 17.37,                "mul": 17.37, "div": 255,                "nullmin": 0,                 "unit": "volts"   }, "name": "Battery voltage after ignition"},
     {"id": "KIA_BATTERY_SOC",                 "path": "Battery", "fmt": {"bix": 48,  "len": 8, "max": 255,                                                                         "nullmax": 255, "unit": "percent" }, "name": "12V battery state of charge"},
     {"id": "KIA_IAT",                         "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
     {"id": "KIA_EIT",                         "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
     {"id": "KIA_INTAKE_TEMP",                 "path": "Engine",  "fmt": {"bix": 264, "len": 8, "max": 143.2547,                           "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Intake air temperature",         "suggestedMetric": "intakeAirTemperature"},
-    {"id": "KIA_EOT",                         "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "KIA_OIL_TEMP",                    "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143.2547,                           "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "KIA_EOT_7E0",                     "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "KIA_EOT_26",                      "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"}
+    {"id": "KIA_EOT",                         "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,                                "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"},
+    {"id": "KIA_OIL_TEMP",                    "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143.2547,                           "div": 1.3333, "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"},
+    {"id": "KIA_EOT_7E0",                     "path": "Engine",  "fmt": {"bix": 272, "len": 8, "max": 143,      "min": -48, "mul": 3,     "div": 4,      "add": -48,                               "unit": "celsius" }, "name": "Engine oil temperature",         "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E002"}, "freq": 5,
   "signals": [
@@ -802,7 +802,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E007"}, "freq": 30,
   "signals": [
-    {"id": "KIA_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input"},
+    {"id": "KIA_FLI_INPUT",         "path": "Fuel",   "fmt": {"bix": 112, "len": 16, "blsb": true, "max": 6553,           "div": 10,    "unit": "liters" }, "name": "Fuel level input",             "suggestedMetric": "fuelTankLevel"},
     {"id": "KIA_INJ_CORR_FACTOR_1", "path": "Engine", "fmt": {"bix": 208, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 1"},
     {"id": "KIA_INJ_CORR_FACTOR_2", "path": "Engine", "fmt": {"bix": 224, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 2"},
     {"id": "KIA_INJ_CORR_FACTOR_3", "path": "Engine", "fmt": {"bix": 240, "len": 16, "blsb": true, "max": 2,    "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Injector correction factor 3"},
@@ -857,7 +857,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E011"}, "freq": 5,
   "signals": [
-    {"id": "KIA_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Calculated oil temperature"}
+    {"id": "KIA_CALC_OIL_T", "path": "Engine", "fmt": {"bix": 304, "len": 8, "max": 215, "min": -40, "add": -40, "nullmin": -40, "unit": "celsius" }, "name": "Calculated oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E013"}, "freq": 0.25,
   "signals": [
@@ -957,7 +957,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "E0F1"}, "freq": 5,
   "signals": [
-    {"id": "KIA_EOT_7E0_2",           "path": "Engine", "fmt": {"bix": 144, "len": 8, "max": 143,  "min": -48,  "mul": 3,       "div": 4,     "add": -48,  "unit": "celsius" }, "name": "Engine oil temperature"},
+    {"id": "KIA_EOT_7E0_2",           "path": "Engine", "fmt": {"bix": 144, "len": 8, "max": 143,  "min": -48,  "mul": 3,       "div": 4,     "add": -48,  "unit": "celsius" }, "name": "Engine oil temperature",                          "suggestedMetric": "engineOilTemperature"},
     {"id": "KIA_EXH_GAS_VOLUME_FLOW", "path": "Engine", "fmt": {"bix": 240, "len": 8, "max": 2000,              "mul": 78449,   "div": 10000,              "unit": "unknown" }, "name": "Exhaust gas volume flow"},
     {"id": "KIA_DPF_DIFF_P",          "path": "Engine", "fmt": {"bix": 248, "len": 8, "max": 1000, "min": -100, "mul": 431.373, "div": 100,   "add": -100, "unit": "unknown" }, "name": "Diesel particulate filter differential pressure"},
     {"id": "KIA_7E0_E0F1_B31_RAW",    "path": "Engine", "fmt": {"bix": 248, "len": 8, "max": 255,                                                          "unit": "scalar"  }, "name": "Engine read E0F1, byte 31, raw"}
@@ -983,9 +983,9 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED02"}, "freq": 5,
   "signals": [
-    {"id": "KIA_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 251, "min": -4,                               "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature"},
-    {"id": "KIA_EOT_7E0_V2",         "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature"},
-    {"id": "KIA_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature"},
+    {"id": "KIA_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 251, "min": -4,                               "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
+    {"id": "KIA_EOT_7E0_V2",         "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
+    {"id": "KIA_EOT_V2",             "path": "Engine", "fmt": {"bix": 184, "len": 8, "max": 215, "min": -40,                              "add": -4,  "unit": "celsius"     }, "name": "Engine oil temperature",                "suggestedMetric": "engineOilTemperature"},
     {"id": "KIA_ENG_OIL_LEVEL_LAST", "path": "Engine", "fmt": {"bix": 192, "len": 8, "max": 127,             "mul": 42969, "div": 100000, "add": 18,  "unit": "millimeters" }, "name": "Engine oil level - last average value"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED03"}, "freq": 30,
@@ -1006,7 +1006,7 @@
     {"id": "KIA_DPF_ODO_LAST_REGEN",     "path": "Trips",  "fmt": {"bix": 328, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Diesel particulate filter odometer at last regeneration"},
     {"id": "KIA_DPF_DIST_SINCE_REGEN",   "path": "Trips",  "fmt": {"bix": 360, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Diesel particulate filter distance since last regeneration"},
     {"id": "KIA_DIST_SINCE_DPF_REGEN",   "path": "Trips",  "fmt": {"bix": 360, "len": 32, "max": 50000,                      "div": 1000,               "unit": "kilometers" }, "name": "Distance since last DPF regeneration"},
-    {"id": "KIA_ODO_7E0",                "path": "Trips",  "fmt": {"bix": 392, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Odometer"},
+    {"id": "KIA_ODO_7E0",                "path": "Trips",  "fmt": {"bix": 392, "len": 32, "max": 4294967,                    "div": 1000,               "unit": "kilometers" }, "name": "Odometer",                                                               "suggestedMetric": "odometer"},
     {"id": "KIA_DPF_REGEN_SUCCESS_ST",   "path": "Engine", "fmt": {"bix": 407, "len": 1,  "max": 1,                                                     "unit": "offon"      }, "name": "Diesel particulate filter regen success state"},
     {"id": "KIA_SUCCESSFUL_REGEN_ST",    "path": "Engine", "fmt": {"bix": 424, "len": 8,  "max": 1,                                                     "unit": "scalar"     }, "name": "Successful regeneration state"},
     {"id": "KIA_DPF_REGEN_ST",           "path": "Engine", "fmt": {"bix": 431, "len": 1,  "max": 1,                                                     "unit": "offon"      }, "name": "Diesel particulate filter regeneration state"},
@@ -1030,8 +1030,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "ED07"}, "freq": 5,
   "signals": [
-    {"id": "KIA_EOT_7E0_V3",  "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature"},
-    {"id": "KIA_EOT_7E0_7E0", "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
+    {"id": "KIA_EOT_7E0_V3", "path": "Engine", "fmt": {"bix": 152, "len": 8, "max": 149.9965, "min": -50, "mul": 0.7843, "add": -50, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "ED08"}, "freq": 5,
   "signals": [
@@ -1082,7 +1081,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"21": "A0"}, "freq": 0.25,
   "signals": [
-    {"id": "KIA_ENGINE_RPM_TCM",        "path": "Engine",       "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Engine RPM"},
+    {"id": "KIA_ENGINE_RPM_TCM",        "path": "Engine",       "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
     {"id": "KIA_VSS_V3",                "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                        "unit": "kilometersPerHour" }, "name": "Vehicle speed",                            "suggestedMetric": "speed"},
     {"id": "KIA_APP_REL_TCM_PRE11",     "path": "Control",      "fmt": {"bix": 56,  "len": 8,  "max": 100,                   "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "KIA_APP_REL_TCM",           "path": "Control",      "fmt": {"bix": 64,  "len": 8,  "max": 100,                   "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Relative accelerator pedal position"},
@@ -1090,8 +1089,7 @@
     {"id": "KIA_TURBINE_SPEED",         "path": "Engine",       "fmt": {"bix": 72,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Turbine speed"},
     {"id": "KIA_OUTPUT_SPEED_PRE11",    "path": "Engine",       "fmt": {"bix": 80,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Output speed"},
     {"id": "KIA_OUTPUT_SPEED",          "path": "Engine",       "fmt": {"bix": 88,  "len": 16, "max": 16383.75,                          "div": 4,                "unit": "rpm"               }, "name": "Output speed"},
-    {"id": "KIA_ATF_T",                 "path": "Transmission", "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature"},
-    {"id": "KIA_ATF_T_7E1",             "path": "Transmission", "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "KIA_ATF_T",                 "path": "Transmission", "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                          "add": -40,  "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "KIA_TORQUE_CONVERTER_SLIP", "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 15871.75, "min": -512,             "div": 4,   "add": -512, "unit": "rpm"               }, "name": "Torque converter slip"},
     {"id": "KIA_CURRENT_GEAR",          "path": "Transmission", "fmt": {"bix": 168, "len": 8,  "max": 255,                                                        "unit": "scalar"            }, "name": "Current gear",                             "suggestedMetric": "gear"},
     {"id": "KIA_COMMANDED_GEAR",        "path": "Transmission", "fmt": {"bix": 176, "len": 8,  "max": 255,                                                        "unit": "scalar"            }, "name": "Commanded gear"},
@@ -1124,14 +1122,13 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "01A0"}, "freq": 0.25,
   "signals": [
-    {"id": "KIA_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "KIA_RPM",                       "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
+    {"id": "KIA_RPM_7E1",                   "path": "Movement",     "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Engine RPM",                               "suggestedMetric": "engineSpeed"},
     {"id": "KIA_VSS_7E1",                   "path": "Movement",     "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                                                        "unit": "kilometersPerHour" }, "name": "Vehicle speed",                            "suggestedMetric": "speed"},
     {"id": "KIA_REL_APP",                   "path": "Movement",     "fmt": {"bix": 64,  "len": 8,  "max": 100,                    "mul": 100, "div": 255,                                             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "KIA_TURBINE_SPEED_V2",          "path": "Movement",     "fmt": {"bix": 72,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Turbine speed"},
     {"id": "KIA_OUTPUT_SPEED_V2",           "path": "Movement",     "fmt": {"bix": 88,  "len": 16, "max": 16383.75,                           "div": 4,                                               "unit": "rpm"               }, "name": "Output speed"},
     {"id": "KIA_OUTPUT_SPEED_7E1",          "path": "Movement",     "fmt": {"bix": 88,  "len": 16, "max": 8191.75,  "min": -8192,             "div": 4,                "sign": true,                  "unit": "rpm"               }, "name": "Output speed"},
-    {"id": "KIA_ATF_T_7E1_V2",              "path": "Engine",       "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                           "add": -40,                                 "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "KIA_ATF_T_7E1",                 "path": "Engine",       "fmt": {"bix": 104, "len": 8,  "max": 215,      "min": -40,                           "add": -40,                                 "unit": "celsius"           }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "KIA_TORQUE_CONVERTER_SLIP_V2",  "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 15871.75, "min": -512,              "div": 4,   "add": -512,                                "unit": "rpm"               }, "name": "Torque converter slip"},
     {"id": "KIA_TORQUE_CONVERTER_SLIP_7E1", "path": "Engine",       "fmt": {"bix": 128, "len": 16, "max": 15871.75, "min": -512,              "div": 4,   "add": -512,               "nullmin": -512, "unit": "rpm"               }, "name": "Torque converter slip"},
     {"id": "KIA_GEAR_V2",                   "path": "Transmission", "fmt": {"bix": 160, "len": 8,  "max": 255,                                                                                        "unit": "scalar"            }, "name": "Gear selector"},
@@ -1174,8 +1171,8 @@
   "signals": [
     {"id": "KIA_DUAL_CLU_TRANS_ODD",       "path": "Transmission", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                                     "unit": "scalar"  }, "name": "Dual-clutch transmission odd shaft, gear engaged"},
     {"id": "KIA_DUAL_CLU_TRANS_EVEN",      "path": "Transmission", "fmt": {"bix": 40,  "len": 8,  "max": 255,                                                     "unit": "scalar"  }, "name": "Dual-clutch transmission even shaft, gear engaged"},
-    {"id": "KIA_DUAL_CLU_ATF_T_1",         "path": "Engine",       "fmt": {"bix": 48,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 1"},
-    {"id": "KIA_DUAL_CLU_ATF_T_2",         "path": "Engine",       "fmt": {"bix": 56,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 2"},
+    {"id": "KIA_DUAL_CLU_ATF_T_1",         "path": "Engine",       "fmt": {"bix": 48,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 1",         "suggestedMetric": "transmissionFluidTemperature"},
+    {"id": "KIA_DUAL_CLU_ATF_T_2",         "path": "Engine",       "fmt": {"bix": 56,  "len": 8,  "max": 215, "min": -40,                             "add": -40, "unit": "celsius" }, "name": "Dual-clutch transmission fluid temperature 2",         "suggestedMetric": "transmissionFluidTemperature"},
     {"id": "KIA_DUAL_CLU_TRANS_CLU_1_P",   "path": "Engine",       "fmt": {"bix": 192, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission clutch 1, pressure sensor a"},
     {"id": "KIA_DUAL_CLU_TRANS_CLU_2_P_B", "path": "Engine",       "fmt": {"bix": 208, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission clutch 2, pressure sensor b"},
     {"id": "KIA_DUAL_CLU_TRANS_LINE_P_C",  "path": "Engine",       "fmt": {"bix": 224, "len": 16, "max": 127,             "mul": 19.53, "div": 10000,             "unit": "bars"    }, "name": "Dual-clutch transmission line pressure, sensor c"}
@@ -1459,7 +1456,8 @@
     {"id": "KIA_HVBAT_PLUG_NORM",              "path": "Battery",  "fmt": {"bix": 74,  "len": 1,  "max": 1,                                                                                   "unit": "offon"         }, "name": "Normal charge port state",             "suggestedMetric": "pluggedIn"},
     {"id": "KIA_NORMAL_CHARGE_PORT",           "path": "Battery",  "fmt": {"bix": 74,  "len": 1,  "max": 1,                                                                                   "unit": "scalar"        }, "name": "Normal charge port"},
     {"id": "KIA_BMS_MAIN_RELAY",               "path": "Battery",  "fmt": {"bix": 79,  "len": 1,  "max": 1,                                                                                   "unit": "scalar"        }, "name": "Battery management system main relay"},
-    {"id": "KIA_HVBAT_CURR",                   "path": "Battery",  "fmt": {"bix": 80,  "len": 16, "max": 3276.7,      "min": -3276.8, "div": 10,              "sign": true,                   "unit": "amps"          }, "name": "HV battery current"},
+    {"id": "KIA_HVBAT_CURR",                   "path": "Battery",  "fmt": {"bix": 80,  "len": 16, "max": 3276.7,      "min": -3276.8, "div": 10,              "sign": true,                   "unit": "amps"          }, "name": "HV battery current",                   "suggestedMetric": "tractionBatteryCurrent"},
+    {"id": "KIA_BATTERY_CURRENT",              "path": "Battery",  "fmt": {"bix": 80,  "len": 16, "max": 3276.7,      "min": -3276.8, "div": 10,              "sign": true,                   "unit": "amps"          }, "name": "Battery current"},
     {"id": "KIA_HVBAT_VDC",                    "path": "Battery",  "fmt": {"bix": 96,  "len": 16, "max": 6553.5,                      "div": 10,                                              "unit": "volts"         }, "name": "HV battery DC voltage"},
     {"id": "KIA_BATTERY_DC_VOLTAGE",           "path": "Battery",  "fmt": {"bix": 96,  "len": 16, "max": 1000,                        "div": 10,                                              "unit": "volts"         }, "name": "Battery DC voltage",                   "suggestedMetric": "tractionBatteryVoltage"},
     {"id": "KIA_HVBAT_T_MAX",                  "path": "Battery",  "fmt": {"bix": 112, "len": 8,  "max": 127,         "min": -127,                            "sign": true,                   "unit": "celsius"       }, "name": "HV battery temperature, maximum"},
@@ -1503,7 +1501,7 @@
     {"id": "KIA_INVRT_CV",                     "path": "Battery",  "fmt": {"bix": 408, "len": 16, "max": 65535,                                                             "nullmax": 65535, "unit": "volts"         }, "name": "Inverter capacitor voltage"},
     {"id": "KIA_INVERTER_CAPACITOR_VOLTAGE",   "path": "Battery",  "fmt": {"bix": 408, "len": 16, "max": 1000,                                                              "nullmax": 1000,  "unit": "volts"         }, "name": "Inverter capacitor voltage"},
     {"id": "KIA_RPM_7E4",                      "path": "Engine",   "fmt": {"bix": 424, "len": 16, "max": 65535,                                                                               "unit": "rpm"           }, "name": "Drive motor speed"},
-    {"id": "KIA_RPM_V3",                       "path": "Movement", "fmt": {"bix": 424, "len": 16, "max": 10100,       "min": -10100,                          "sign": true,                   "unit": "rpm"           }, "name": "Drive motor speed 1"},
+    {"id": "KIA_RPM_V2",                       "path": "Movement", "fmt": {"bix": 424, "len": 16, "max": 10100,       "min": -10100,                          "sign": true,                   "unit": "rpm"           }, "name": "Drive motor speed 1"},
     {"id": "KIA_DRIVE_MOTOR_SPEED_1",          "path": "Movement", "fmt": {"bix": 424, "len": 16, "max": 32767,       "min": -32768,                          "sign": true,                   "unit": "rpm"           }, "name": "Drive motor speed 1"},
     {"id": "KIA_DRIVE_MOTOR_SPEED_2",          "path": "Movement", "fmt": {"bix": 440, "len": 16, "max": 32767,       "min": -32768,                          "sign": true,                   "unit": "rpm"           }, "name": "Drive motor speed 2"},
     {"id": "KIA_ISO_R",                        "path": "Battery",  "fmt": {"bix": 456, "len": 16, "max": 65535,                                                                               "unit": "kiloohms"      }, "name": "Isolation resistance"},
@@ -1923,8 +1921,7 @@
   ]},
 { "hdr": "7E5", "dbg": true, "cmd": {"21": "C0"}, "freq": 0.25,
   "signals": [
-    {"id": "KIA_RPM_V2",                  "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM"},
-    {"id": "KIA_RPM_7E5",                 "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
+    {"id": "KIA_RPM",                     "path": "Engine",   "fmt": {"bix": 32,  "len": 16, "max": 16383.75,                         "div": 4,               "unit": "rpm"               }, "name": "Engine RPM",                          "suggestedMetric": "engineSpeed"},
     {"id": "KIA_VSS_AWD",                 "path": "Movement", "fmt": {"bix": 48,  "len": 8,  "max": 255,                                                      "unit": "kilometersPerHour" }, "name": "Vehicle speed",                       "suggestedMetric": "speed"},
     {"id": "KIA_APP_REL_AWD",             "path": "Control",  "fmt": {"bix": 56,  "len": 8,  "max": 100,                  "mul": 100, "div": 255,             "unit": "percent"           }, "name": "Relative accelerator pedal position"},
     {"id": "KIA_SUPPLY_VOLTAGE",          "path": "Battery",  "fmt": {"bix": 64,  "len": 8,  "max": 25.5,                             "div": 10,              "unit": "volts"             }, "name": "Supply voltage"},
